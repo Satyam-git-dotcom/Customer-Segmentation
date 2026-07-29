@@ -1,0 +1,11 @@
+# Ignore dataset file as specified in assignment instructions
+Mall_Customers.csv
+
+# Temporary generation scripts
+generate_notebook.py
+build_assignment7.py
+
+# Python / Jupyter temporary files
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
